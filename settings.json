@@ -1,0 +1,96 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "git": {
+    "date_format": "locale",
+  },
+  "cursor_shape": "bar",
+  "hide_mouse": "never",
+  "reduce_motion": "off",
+  "cursor_animation": {
+    "enabled": true,
+  },
+  "scrollbar": {
+    "cursors": true,
+  },
+  "mouse_wheel_zoom": false,
+  "fast_scroll_sensitivity": 2.0,
+  "ui_font_family": "JetBrains Mono",
+  "buffer_font_family": "Victor Mono",
+  "cli_default_open_behavior": "existing_window",
+  "scroll_sensitivity": 0.4,
+  "buffer_font_weight": 500.0,
+  "project_panel": {
+    "dock": "left",
+    "show_diagnostics": "all",
+  },
+
+  "diagnostics": {
+    "inline": {
+      "enabled": true,
+      "update_debounce_ms": 0,
+    },
+    "lsp_pull_diagnostics": {
+      "enabled": true,
+      "debounce_ms": 0,
+    },
+  },
+  "restore_on_startup": "last_session",
+  "session": {
+    "trust_all_worktrees": true,
+  },
+  "terminal": {
+    "font_weight": 600.0,
+    "font_size": 22.0,
+    "font_family": "Victor Mono",
+    "blinking": "on",
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+  },
+  "status_bar": {
+    "experimental.show": false,
+  },
+  "sticky_scroll": {
+    "enabled": false,
+  },
+  "tabs": {
+    "file_icons": true,
+  },
+  "minimap": {
+    "show": "never",
+  },
+  "current_line_highlight": "all",
+  "cursor_blink": true,
+  "file_scan_exclusions": ["zig-cache/", "..."],
+  "indent_guides": {
+    "enabled": true,
+    "coloring": "indent_aware",
+    "background_coloring": "disabled",
+    "line_width": 2,
+    "active_line_width": 3,
+  },
+  "colorize_brackets": true,
+  "auto_indent_on_paste": false,
+  "use_on_type_format": false,
+  "format_on_save": "on",
+  "soft_wrap": "editor_width",
+  "base_keymap": "VSCode",
+  "icon_theme": "Catppuccin Latte",
+  "ui_font_size": 21,
+  "buffer_font_size": 22.0,
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Catppuccin Mocha (Blur) [Light]",
+  },
+
+  /* AI */
+}
