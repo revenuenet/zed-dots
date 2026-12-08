@@ -1,0 +1,30 @@
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-n": "file_finder::Toggle",
+      "ctrl-d": "pane::CloseActiveItem",
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-.": [
+        "editor::ToggleComments",
+        {
+          "advance_downwards": false,
+          "comment_empty_lines": true,
+        },
+      ],
+      "ctrl-/": "editor::ToggleBlockComments",
+      "ctrl-l": "editor::SelectDown",
+      "ctrl-k": "editor::SelectUp",
+      "ctrl-;": null,
+      "ctrl-{": null,
+      "ctrl-}": null,
+      "ctrl-alt-right": "editor::MoveToEndOfLine",
+      "ctrl-alt-left": "editor::MoveToBeginningOfLine",
+      "ctrl-d": ["pane::CloseActiveItem", { "close_pinned": false }],
+    },
+  },
+]
