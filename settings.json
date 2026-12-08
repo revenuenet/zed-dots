@@ -8,16 +8,16 @@
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
   "git": {
-    "date_format": "locale",
+    "date_format": "locale"
   },
   "cursor_shape": "bar",
   "hide_mouse": "never",
   "reduce_motion": "off",
   "cursor_animation": {
-    "enabled": true,
+    "enabled": true
   },
   "scrollbar": {
-    "cursors": true,
+    "cursors": true
   },
   "mouse_wheel_zoom": false,
   "fast_scroll_sensitivity": 2.0,
@@ -28,44 +28,44 @@
   "buffer_font_weight": 500.0,
   "project_panel": {
     "dock": "left",
-    "show_diagnostics": "all",
+    "show_diagnostics": "all"
   },
 
   "diagnostics": {
     "inline": {
       "enabled": true,
-      "update_debounce_ms": 0,
+      "update_debounce_ms": 0
     },
     "lsp_pull_diagnostics": {
       "enabled": true,
-      "debounce_ms": 0,
-    },
+      "debounce_ms": 0
+    }
   },
   "restore_on_startup": "last_session",
   "session": {
-    "trust_all_worktrees": true,
+    "trust_all_worktrees": true
   },
   "terminal": {
     "font_weight": 600.0,
     "font_size": 22.0,
     "font_family": "Victor Mono",
-    "blinking": "on",
+    "blinking": "on"
   },
   "telemetry": {
     "diagnostics": false,
-    "metrics": false,
+    "metrics": false
   },
   "status_bar": {
-    "experimental.show": false,
+    "experimental.show": false
   },
   "sticky_scroll": {
-    "enabled": false,
+    "enabled": false
   },
   "tabs": {
-    "file_icons": true,
+    "file_icons": true
   },
   "minimap": {
-    "show": "never",
+    "show": "never"
   },
   "current_line_highlight": "all",
   "cursor_blink": true,
@@ -75,7 +75,7 @@
     "coloring": "indent_aware",
     "background_coloring": "disabled",
     "line_width": 2,
-    "active_line_width": 3,
+    "active_line_width": 3
   },
   "colorize_brackets": true,
   "auto_indent_on_paste": false,
@@ -89,8 +89,8 @@
   "theme": {
     "mode": "dark",
     "light": "One Light",
-    "dark": "Catppuccin Mocha (Blur) [Light]",
-  },
+    "dark": "Catppuccin Mocha (Blur) [Light]"
+  }
 
   /* AI */
 }

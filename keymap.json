@@ -3,8 +3,8 @@
     "context": "Workspace",
     "bindings": {
       "ctrl-n": "file_finder::Toggle",
-      "ctrl-d": "pane::CloseActiveItem",
-    },
+      "ctrl-d": "pane::CloseActiveItem"
+    }
   },
   {
     "context": "Editor",
@@ -13,8 +13,8 @@
         "editor::ToggleComments",
         {
           "advance_downwards": false,
-          "comment_empty_lines": true,
-        },
+          "comment_empty_lines": true
+        }
       ],
       "ctrl-/": "editor::ToggleBlockComments",
       "ctrl-l": "editor::SelectDown",
@@ -24,7 +24,7 @@
       "ctrl-}": null,
       "ctrl-alt-right": "editor::MoveToEndOfLine",
       "ctrl-alt-left": "editor::MoveToBeginningOfLine",
-      "ctrl-d": ["pane::CloseActiveItem", { "close_pinned": false }],
-    },
-  },
+      "ctrl-d": ["pane::CloseActiveItem", { "close_pinned": false }]
+    }
+  }
 ]
