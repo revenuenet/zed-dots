@@ -14,7 +14,7 @@
   "hide_mouse": "never",
   "reduce_motion": "off",
   "cursor_animation": {
-    "enabled": true
+    "enabled": false
   },
   "scrollbar": {
     "cursors": true
